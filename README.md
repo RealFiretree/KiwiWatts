@@ -31,5 +31,5 @@ This project dives into:
 - Renewable energy data sources for New Zealand
 
 
-*Created by Armaan Gangurde*
+*Created by Armaan Gangurde & Divya Chauhan*
 
