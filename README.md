@@ -7,10 +7,9 @@ An interactive Power BI dashboard exploring New Zealand’s energy consumption, 
 ## 📊 Overview
 
 This project dives into:
-- Total energy consumption trends over the years
-- Breakdown of renewable vs non-renewable sources
-- Key performance indicators (KPIs) for clean energy
-- Insights into New Zealand’s progress in sustainable power
+- Trends of renewable energy output over the years
+- Key insights into dominant renewable energy sources
+- Summary of New Zealand’s progress in sustainable power
 
 ---
 
